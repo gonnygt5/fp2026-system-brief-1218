@@ -554,7 +554,7 @@ h4{font-size:clamp(21px,1.68vw,32px);line-height:1.53;margin:0 0 .4em;letter-spa
 .consultation small{font-size:.63em;font-weight:500;letter-spacing:.05em;flex-shrink:0}
 
 .plan p span{white-space:nowrap}
-.topics{display:grid;grid-template-columns:23% 35% 38%;gap:2%;font-size:clamp(16px,1.16vw,21px);line-height:1.72}
+.topics{display:grid;grid-template-columns:17% 26.5% 27% 25%;gap:1.5%;font-size:clamp(16px,1.16vw,21px);line-height:1.72}
 .topics h5{margin:0 0 .4em;color:var(--ink);font:700 1.21em/1.4 var(--serif);letter-spacing:.02em}
 .topics>div+div{border-left:1px solid var(--rule);padding-left:5.4%}
 .topics p+p{margin-top:.57em}
@@ -571,7 +571,7 @@ h4{font-size:clamp(21px,1.68vw,32px);line-height:1.53;margin:0 0 .4em;letter-spa
 @media print{
   .consultation{margin-top:.72em;padding-top:.65em}
   .consultation h4{font-size:20px;margin-bottom:.42em;line-height:1.35}
-  .topics{font-size:13.6px;line-height:1.45;letter-spacing:.004em;grid-template-columns:22% 36.5% 37.5%}
+  .topics{font-size:13px;line-height:1.45;letter-spacing:.004em;grid-template-columns:15.75% 28% 28.5% 24%;gap:1.25%}
   .topics h5{font-size:16px;margin-bottom:.24em}
   .topics p+p{margin-top:.34em}
 }
@@ -881,7 +881,7 @@ h4{font-size:clamp(21px,1.68vw,32px);line-height:1.53;margin:0 0 .4em;letter-spa
     </table>
     <p class="references">参考資料　Unity「Camera.targetDisplay」「Cluster Display」　NVIDIA「Frame Lock」　Datapath「Fx4」　Epson「Blending the Image Edges」</p>
     <div class="consultation">
-      <h4>中野さんに伺いたいこと<small>後藤より</small></h4>
+      <h4>伺いたいこと</h4>
       <div class="topics">
         <div>
           <h5>全面投影</h5>
@@ -890,12 +890,17 @@ h4{font-size:clamp(21px,1.68vw,32px);line-height:1.53;margin:0 0 .4em;letter-spa
         <div>
           <h5>監視と通知</h5>
           <p>アプリが動いたまま映像が止まりました。スタッフへの自動通知は検討中です（第4章）。</p>
-          <p>中野さんの現場では、どなたが何を見て監視していますか。映像の停止や描画の乱れをどう検知し、誰にどんな方法で通知していますか。</p>
+          <p>そちらの現場では、どなたが何を見て監視していますか。映像の停止や描画の乱れをどう検知し、誰にどんな方法で通知していますか。</p>
         </div>
         <div>
           <h5>機器の不調と連携</h5>
           <p>無線の中継機が止まり、約2時間分の受付記録が復旧後に届きました（第3章）。</p>
           <p>PC・投影機・センサー・タグ読み取り機の不調や、通信切れ、機器間の合図の取りこぼしをどう防ぎ、どう検知して復旧していますか。</p>
+        </div>
+        <div>
+          <h5>NFCタグの破損</h5>
+          <p>来場者のタグが物理的に破損し、読み取れなくなりました。</p>
+          <p>置き方の問題と破損をどう見分けますか。その場で何を代わりに使い、交換時に花の記録をどう引き継ぎますか。</p>
         </div>
       </div>
     </div>
