@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>フラワーパーク 2026 ｜ ランタンの記録と会場運営、庭・テントの投影</title>
+<style>
+*{box-sizing:border-box}
+:root{
+  --paper:#faf8f2;
+  --ink:#132e21;
+  --text:#1d3227;
+  --soft:#43584d;
+  --rule:#98a89e;
+  --cut:#c9d0c6;
+  --serif:"Yu Mincho","YuMincho","Hiragino Mincho ProN","BIZ UDMincho","Noto Serif CJK JP",serif;
+  --sans:"Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
+  --gap:clamp(30px,2.7vw,46px);
+  --in:clamp(28px,3.15vw,60px)
+}
+body,h1,h2,h3,h4,ol,p,figure{margin:0;padding:0}
+html{color-scheme:light}
+body{background:var(--paper);color:var(--text);font:400 clamp(15px,1.12vw,19px)/1.8 var(--sans);letter-spacing:.018em;line-break:strict;overflow-wrap:anywhere}
+img{display:block;width:100%;height:auto}
+strong,h1,h2,h3,h4,.mast{color:var(--ink)}
+h1,h2,h3,h4,.mast,.folio{font-family:var(--serif);font-weight:700;letter-spacing:.035em;line-height:1.45}
+a{color:inherit;text-decoration:none;text-underline-offset:.35em}
+a:hover,a:focus-visible{text-decoration:underline}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.wrap{width:min(calc(100% - var(--in)*2),1600px);margin-inline:auto}
+.folio{display:none}
+.title span,.intro span{display:inline-block}
+h4,.chapter,.title{text-wrap:balance}
+p{line-break:strict;text-wrap:pretty}
+.mast,.mast nav,.chapter,.line,.note,.elsewhere{display:flex;align-items:center}
+.mast{gap:4.5vw;min-height:clamp(62px,4.5vw,80px);justify-content:space-between;line-height:1.3}
+.mast p{font-size:clamp(20px,1.9vw,32px);letter-spacing:.045em}
+.mast nav{margin-left:auto;gap:3.2vw;font-size:clamp(15px,1.17vw,20px)}
+.mast a,.up{padding:.7em 0}
+time,.chapter span,.folio{font-variant-numeric:lining-nums tabular-nums}
+time{font-size:clamp(16px,1.34vw,22px);font-weight:500;letter-spacing:.045em}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#0a090a;color:#fff}
+.panorama,.hero:after{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.panorama{object-fit:cover;object-position:0 50%;width:150%;height:138%;top:-19%}
+.hero:after{content:"";background:linear-gradient(90deg,rgba(3,5,9,.77),rgba(4,6,11,.57) 28%,rgba(3,5,8,.19) 46%,transparent 56%)}
+.intro{padding:3vw 2vw;display:flex;flex-direction:column;justify-content:center;min-height:clamp(285px,26vw,540px);text-shadow:0 2px 12px #000}
+h1{font-size:clamp(36px,3.55vw,67px);line-height:1.36;letter-spacing:.045em;color:#fff}
+.intro p{margin-top:.68em;line-height:1.85;font-size:clamp(15px,1.27vw,23px);font-weight:500;letter-spacing:.04em}
+.journey{padding-block:clamp(32px,2.8vw,54px) clamp(40px,4.6vw,82px)}
+.chapter{font-size:clamp(27px,2.45vw,46px);line-height:1.36;letter-spacing:.05em}
+.chapter span{display:inline-flex;font-family:var(--serif);font-size:.87em;align-items:center;letter-spacing:.025em;flex:none}
+.chapter span:after{content:"";display:inline-block;width:1.9em;height:1px;background:currentColor;margin:0 .9em 0 .78em}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;gap:var(--gap);margin-top:clamp(20px,1.9vw,36px)}
+.steps li{position:relative}
+.steps img{aspect-ratio:1.62;object-fit:cover;background:#0b0d14}
+.steps li+li:before{content:"→";position:absolute;left:calc(-1 * var(--gap));width:var(--gap);top:0;aspect-ratio:1;line-height:1;text-align:center;transform:translateY(-50%);margin-top:30.86%;height:1em;font-size:clamp(22px,1.62vw,26px);font-family:var(--serif);color:var(--ink)}
+.steps h3{font-size:clamp(20px,1.65vw,31px);margin:.64em 0 .33em;letter-spacing:.01em}
+.steps p{line-height:1.78;font-size:clamp(15px,1.085vw,19px)}
+.note,.elsewhere{align-items:baseline;border-top:1px solid var(--rule);gap:3.1%;line-height:1.85}
+.note{margin-top:clamp(26px,2.6vw,48px);padding:1.55em 0 1.36em}
+.note h3,.elsewhere h3{flex:0 0 22%;font-size:clamp(21px,1.72vw,32px);letter-spacing:.03em}
+.note p+p{margin-top:.42em}
+.elsewhere{border-color:var(--cut);padding-top:1.3em;font-size:.95em;color:var(--soft)}
+.elsewhere h3{font-size:clamp(19px,1.4vw,26px)}
+.projection{border-top:1px solid var(--rule);padding-block:clamp(42px,4.3vw,82px)}
+.line{justify-content:space-between}
+.up{font-family:var(--sans);color:var(--soft);font-size:.9em;font-weight:500}
+.title{font-size:clamp(32px,3.06vw,57px);line-height:1.42;margin:.6em 0 .8em;letter-spacing:.045em}
+.spread{display:grid;grid-template-columns:1.24fr 1fr;column-gap:4.5%;align-items:start}
+.venue img{object-fit:cover;aspect-ratio:1.49}
+#tent .venue img{aspect-ratio:1.61;object-position:42% 50%}
+figcaption{font-size:clamp(14px,1vw,18px);line-height:1.8;color:var(--soft);margin-top:.67em}
+h4{font-size:clamp(21px,1.68vw,32px);line-height:1.53;margin:0 0 .4em;letter-spacing:.025em}
+.explain>p,.finish p{font-size:clamp(15px,1.135vw,20px);line-height:1.89}
+.detail{margin:1.25em auto 1.65em}
+.detail figcaption{margin-top:.46em}
+.samples{display:grid;grid-template-columns:.81fr 1.25fr;gap:10px;align-items:stretch}
+.samples img{height:100%;min-height:0;object-fit:cover}
+.samples img:first-child{object-position:50% 19%}
+.samples img:last-child{object-fit:contain;background:#000}
+.samples,.survey img{height:clamp(115px,13.5vw,244px)}
+.survey img{object-fit:contain;background:#08111a}
+.outputs,.close{margin-top:clamp(24px,2.5vw,46px)}
+.frames{display:grid;background:#000;gap:1px}
+.frames img{width:100%;height:auto}
+.three{grid-template-columns:repeat(3,1fr)}
+.two{grid-template-columns:repeat(2,1fr)}
+.outputs figcaption{font-size:clamp(14px,1.04vw,18px);margin-top:1em}
+.outputs strong,#next strong{margin-right:1em;color:var(--ink);font-weight:600}
+.close{display:grid;grid-template-columns:1.58fr 1fr;gap:4.5%;border-top:1px solid var(--cut);padding-top:clamp(26px,2.4vw,46px)}
+.close .outputs{margin-top:0}
+#next{margin-top:1.2em;border-top:1px solid var(--rule);padding-top:1em}
+@media screen and (max-width:1100px){
+  .mast{gap:3.2vw}
+  .intro p{max-width:26em}
+  .steps h3{font-size:1.84vw}
+  .note h3,.elsewhere h3{font-size:1.95vw}
+  .spread{column-gap:3%;grid-template-columns:1fr 1fr}
+  .venue img,#tent .venue img{aspect-ratio:1.13}
+  .detail{margin-block:1em 1.28em}
+  .explain>p,.finish p{line-height:1.78}
+  .close{grid-template-columns:1.2fr 1fr;gap:3.2%}
+  h4{font-size:20px}
+}
+@media screen and (max-width:930px){
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2em}
+  .steps li:nth-child(3):before{content:none}
+  .steps h3{font-size:22px}
+  .steps p{font-size:16px}
+  .note,.elsewhere{display:block}
+  .note h3,.elsewhere h3{font-size:22px;margin-bottom:.6em}
+  .elsewhere h3{font-size:19px}
+  .spread,.close{grid-template-columns:1fr;row-gap:1.7em}
+  .venue img,#tent .venue img{aspect-ratio:1.85}
+  .explain{display:grid;grid-template-columns:1fr 1fr;column-gap:4%;align-items:start}
+  .explain .detail{margin:0;grid-area:1/2/5/3;width:100%}
+  .explain .detail img,.samples{height:auto}
+  .explain>.detail+h4{margin-top:1em}
+  .explain .samples img{height:119px}
+  .intro{padding-left:0}
+  .intro p{max-width:20em;line-height:1.6}
+  .panorama{width:156%;height:119%;top:-10%;object-position:19% 47%}
+}
+@media screen and (max-width:740px){
+  :root{--in:clamp(18px,5vw,30px)}
+  .mast{display:grid;padding-block:.95em 0;grid-template-columns:1fr auto;row-gap:.2em}
+  .mast nav{grid-area:2/1/3/3;width:100%;justify-content:space-between;font-size:15px}
+  .mast p{font-size:clamp(17px,4.4vw,22px)}
+  time{font-size:15px}
+  .mast a{padding:.85em 0}
+  .chapter{font-size:clamp(20px,4.9vw,27px);letter-spacing:.01em}
+  .chapter span:after{width:1.26em;margin:0 .7em}
+  .steps h3{font-size:clamp(18px,3.1vw,22px)}
+  .intro{padding:2.2em 0 1.4em;justify-content:flex-start;min-height:clamp(360px,75vw,445px)}
+  h1{font-size:clamp(23px,6.65vw,38px)}
+  .intro p{font-size:clamp(14px,3.45vw,16px);max-width:none;letter-spacing:.01em;line-height:1.75}
+  .panorama{width:100%;height:67%;top:auto;bottom:0;object-position:48% center}
+  .hero:after{background:linear-gradient(180deg,#09080a 0%,#09080a 32%,rgba(9,8,10,.8) 43%,transparent 65%)}
+  .title{font-size:clamp(24px,5.8vw,32px);letter-spacing:.018em;line-height:1.5;margin:.55em 0 .78em}
+  .explain{display:block}
+  .explain .detail{margin-top:1.15em}
+  .explain .samples img{height:clamp(95px,32vw,212px)}
+  .venue img,#tent .venue img{aspect-ratio:auto}
+  .journey,.projection{padding-block:2em 2.35em}
+  .note h3,.elsewhere h3,h4{font-size:20px;letter-spacing:0}
+  .note p+p{margin-top:.75em}
+  .outputs strong{display:block;margin-bottom:.32em;font-size:16px}
+  .three{grid-template-columns:1fr 1fr;column-gap:1px}
+  .three img:nth-child(2){grid-area:1/1/2/3}
+  .steps p,.elsewhere p,.note p,.explain>p,.finish p{font-size:16px;line-height:1.86}
+  .outputs figcaption{margin-top:.72em}
+}
+@media screen and (max-width:585px){
+  .steps{grid-template-columns:1fr;gap:3.33em}
+  .steps h3{font-size:22px;margin-top:.55em}
+  .steps li+li:before,.steps li:nth-child(3):before{content:"↓";top:-1.7em;margin:0;transform:none;left:0;width:100%;height:1em;font-size:22px}
+  .steps img{aspect-ratio:auto}
+  .hero .intro p{max-width:21em}
+  .hero .intro p span{display:block}
+  .two{grid-template-columns:1fr}
+  .three img:nth-child(2){grid-area:1/1/2/3}
+}
+@media screen and (max-width:365px){
+  :root{--in:16px}
+  .mast p{letter-spacing:.01em;font-size:16px}
+  time{font-size:14px;letter-spacing:.01em}
+  .chapter{font-size:19px}
+  .chapter span:after{width:1em;margin:0 .44em}
+  .title{font-size:22px}
+  .mast nav{font-size:14px}
+  .intro{padding-top:1.7em;min-height:340px}
+  .intro p{font-size:13.5px}
+  .steps h3{font-size:21px}
+  .steps p,.elsewhere p,.note p,.explain>p,.finish p{font-size:15px}
+  h4{font-size:18px}
+}
+@media screen and (min-width:2000px){
+  .panorama{width:145%;height:155%;top:-27%}
+  .intro{padding-left:0}
+}
+@page{size:A4 landscape;margin:0}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  :root{--gap:29px}
+  body{font-size:14px;line-height:1.65;letter-spacing:.01em}
+  .wrap{width:auto;margin-inline:40px}
+  .sheet{min-height:209.5mm;break-after:page;break-inside:avoid;background:var(--paper)}
+  .sheet:last-child{break-after:auto}
+  .mast{height:50px;min-height:0}
+  .mast p{font-size:22px}
+  .mast nav,.up{display:none}
+  time{font-size:17px}
+  .hero{height:218px}
+  .intro{height:100%;min-height:0;padding:0 0 0 6px;text-shadow:none}
+  .panorama{width:150%;height:176%;top:-38%}
+  h1{font-size:39px;line-height:1.32}
+  .intro p{font-size:15px;letter-spacing:.02em}
+  .chapter{font-size:26px}
+  .journey{padding:17px 0 14px}
+  .steps{margin-top:13px}
+  .steps h3{font-size:18.8px;margin:.58em 0 .29em;letter-spacing:.005em}
+  .steps img{aspect-ratio:1.72}
+  .steps li+li:before{font-size:21px;margin-top:29.1%}
+  .steps p,.note p,.elsewhere p{font-size:13.6px;line-height:1.64;letter-spacing:.002em}
+  .note{margin-top:15px;padding:12px 0 11px}
+  .note p+p{margin-top:.32em}
+  .note h3,.elsewhere h3{flex:0 0 20%;font-size:19px}
+  .elsewhere{padding-top:10px}
+  .elsewhere h3{font-size:17px}
+  .projection{border:0;padding:27px 0 18px}
+  .projection .line{border-bottom:1px solid var(--rule);padding:0 0 10px}
+  .chapter span{font-size:23px}
+  .folio{display:block;font-size:14px;font-weight:500;letter-spacing:.04em}
+  .title{font-size:32px;margin:15px 0 17px}
+  .spread{grid-template-columns:1.25fr 1fr;gap:32px}
+  .venue img{aspect-ratio:1.54}
+  #tent .venue img{aspect-ratio:1.58}
+  figcaption,.outputs figcaption{font-size:13px;line-height:1.62;margin-top:7px}
+  .explain>p,.finish p{font-size:14px;letter-spacing:.01em;line-height:1.71}
+  h4{font-size:19px;margin-bottom:5px;line-height:1.42}
+  .detail{margin:12px 0}
+  .detail figcaption{font-size:12.6px;margin-top:4px}
+  .samples,.survey img{height:135px}
+  .samples img{height:135px}
+  .outputs{margin-top:19px}
+  .close{margin-top:20px;padding-top:18px;grid-template-columns:1.54fr 1fr;gap:32px}
+  #next{margin-top:11px;padding-top:11px}
+}
+.story .line{border-bottom:1px solid var(--ink);padding-bottom:.35em}
+.ledger,.choices,.stories,.choice{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:3.4%}
+.ledger{grid-template-columns:1fr 1.1fr}
+.writes{list-style:none}
+.writes li{position:relative;padding-left:12%}
+.writes li+li{margin-top:1.15em;padding-top:1.15em;border-top:1px solid var(--rule)}
+.writes h4{position:relative;font-size:clamp(23px,2.04vw,38px);margin-bottom:.2em}
+.writes span{position:absolute;right:100%;width:13.64%;font-size:.95em}
+.screen a{display:block;cursor:zoom-in}
+.screen img{outline:1px solid #bcc6bb;outline-offset:-1px}
+.screen figcaption{margin-top:.5em}
+.screen strong{margin-right:.85em}
+.backup h4{margin:.85em 0 .25em}
+.recovery{border-top:1px solid var(--ink);margin-top:2em;padding-top:1.45em}
+.recovery h3{font-size:clamp(25px,2.32vw,43px);margin-bottom:.78em}
+.choice{grid-template-columns:40% 1fr;column-gap:4.5%;align-items:start}
+.choice h4{margin-bottom:.17em}
+.choice p{font-size:.965em}
+.stories{margin-top:1.4em;gap:1.6em 4.5%}
+.stories article{border-top:1px solid var(--ink);padding-top:1.2em}
+.date{color:var(--soft);font-size:.94em;font-weight:500;margin-bottom:.38em;font-variant-numeric:tabular-nums}
+.result{margin-top:.7em;padding-left:1em;border-left:2px solid var(--rule);color:var(--ink)}
+@media screen{
+  .mast{gap:3vw}
+  .mast nav{gap:2.4vw}
+  .mast a{white-space:nowrap}
+  .story{padding-top:clamp(18px,2vw,36px)}
+  .story .title{font-size:clamp(32px,3.45vw,60px)}
+  .story p:not(.folio,.date){font-size:clamp(16px,1.27vw,21px);line-height:1.72}
+  .story .choice p{font-size:clamp(15px,1.15vw,20px)}
+  .story h4{font-size:clamp(21px,1.86vw,34px)}
+  .writes h4{font-size:clamp(23px,2.15vw,39px)}
+  .screen a:focus-visible{outline-width:2px}
+  .screen a:hover img{outline-color:var(--ink)}
+}
+@media screen and (max-width:1100px){
+  .mast nav{gap:1.7vw}
+  .choice{grid-template-columns:1fr;row-gap:1em}
+  .choice figure{width:100%}
+  .story .choice p{font-size:16px}
+  .choice h4{margin-bottom:.4em}
+  .ledger{grid-template-columns:1fr 1fr}
+  .writes li{padding-left:10%}
+  .writes span{width:11.1%}
+  .story .writes h4{font-size:21px}
+}
+@media screen and (max-width:930px){
+  .mast{gap:2vw}
+  .mast nav{gap:2vw}
+  .mast nav span{display:none}
+  .ledger{grid-template-columns:1fr;row-gap:2em}
+  .writes li{padding-left:3.3em}
+  .writes span{width:2.5em}
+  .writes h4,.backup h4{margin-bottom:.4em}
+  .stories{grid-template-columns:1fr}
+  .story .title{font-size:clamp(26px,4.2vw,35px)}
+  .screen strong{display:block}
+  .screen figcaption{font-size:15px}
+  .story p:not(.date,.folio),.story .choice p{line-height:1.85}
+}
+@media screen and (max-width:740px){
+  .mast{row-gap:.2em}
+  .mast nav{gap:0}
+  .mast nav a{padding-inline:.25em}
+  .mast nav a:first-child{padding-left:0}
+  .mast nav a:last-child{padding-right:0}
+  .story .line{padding-bottom:.43em}
+  .story .title,.recovery h3{font-size:clamp(22px,5.6vw,28px)}
+  .story h4,.story .writes h4{font-size:20px}
+  .writes li{padding-left:2.36em}
+  .writes span{width:1.85em}
+  .stories h4{letter-spacing:.005em;text-wrap:pretty}
+  .choices{grid-template-columns:1fr;row-gap:1.7em}
+  .choice{row-gap:.85em}
+  .recovery{padding-top:1.2em}
+  .recovery h3{letter-spacing:.01em}
+  .screen figcaption,.date{font-size:14px}
+  .screen strong{margin-bottom:.2em}
+}
+@media screen and (max-width:585px){
+  .title span{display:block}
+}
+@media screen and (max-width:365px){
+  .story p:not(.date,.folio),.story .choice p{font-size:15px}
+  .story .writes h4,.story h4{font-size:18px}
+  .story .title{font-size:21px}
+  .recovery h3{font-size:19.5px}
+}
+@media print{
+  .story .line{padding-bottom:10px}
+  .ledger{column-gap:33px}
+  .writes li{padding-left:11%}
+  .writes span{width:12.35%}
+  .writes li+li{margin-top:14px;padding-top:14px}
+  .writes h4{font-size:22px}
+  .screen a{display:contents}
+  .screen strong{margin-right:10px}
+  .backup h4{margin-top:14px}
+  .recovery{margin-top:23px;padding-top:17px}
+  .recovery h3{font-size:24px;margin-bottom:15px}
+  .choice h4{font-size:18px}
+  .choice p{font-size:13.6px}
+  .stories{margin-top:19px;gap:21px 38px}
+  .stories article{padding-top:13px}
+  .stories h4{font-size:20px}
+  .stories p{font-size:14px;line-height:1.62}
+  .stories p.date{font-size:13px;margin-bottom:5px}
+  .result{margin-top:9px}
+}
+@media screen and (min-width:1101px){
+  .story{padding-top:1vw}
+  .story .title{margin:.58em 0 .72em}
+  .writes li+li{margin-top:.96em;padding-top:.96em}
+  .story .backup p{font-size:clamp(16px,1.21vw,21px);line-height:1.63}
+  .backup h4{margin-top:.67em}
+  .recovery{margin-top:1.5em;padding-top:1.24em}
+  .recovery h3{margin-bottom:.64em}
+  .choice p{line-height:1.65}
+}
+@media print{
+  .opening .hero{height:245px}
+  .opening .panorama{height:157%;top:-28%}
+  .opening .journey{padding-top:20px}
+  .opening .note{margin-top:20px;padding-block:14px 13px}
+  .opening .elsewhere{padding-top:12px}
+  .writes li+li{margin-top:19px;padding-top:19px}
+  .choice p{font-size:13.4px}
+  .recovery{margin-top:19px;padding-top:14px}
+  .recovery h3{margin-bottom:13px}
+}
+@media screen and (max-width:930px){
+  .backup .screen a,.stations a{position:relative}
+  .backup .screen a::after,.stations a::after{content:"拡大 ↗";position:absolute;right:0;top:calc(100% + .52em);font:500 13px/1.9 var(--sans);text-decoration:underline;text-underline-offset:.18em}
+}
+#recovery .title{font-size:clamp(34px,4.8vw,84px);line-height:1.25;margin:.47em 0 .13em -.5em;letter-spacing:.028em}
+#recovery .lead{font-size:clamp(17px,1.42vw,24px);line-height:1.65;max-width:66em}
+#recovery .when{margin-top:.95em;font-weight:500;color:var(--soft)}
+.sequence,.findings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+.sequence{list-style:none;margin-top:.6em}
+#recovery h4{font-size:clamp(21px,2.32vw,41px);margin:.18em 0 .28em;line-height:1.4;letter-spacing:.018em}
+.moment{display:flex;align-items:center}
+.moment time{font:700 clamp(48px,4.62vw,79px)/1.07 var(--serif);letter-spacing:.03em;font-variant-numeric:lining-nums tabular-nums;color:var(--ink)}
+.moment span{flex:1;position:relative;height:1.2em;background:linear-gradient(var(--ink),var(--ink)) center/97% 1px no-repeat;margin:.48em 0 0 1.8em}
+.moment span:before,.moment span:after{content:"";position:absolute;top:50%;width:.92em;height:.92em;border:1.7px solid var(--ink);background:var(--paper);border-radius:50%;transform:translateY(-50%);box-sizing:border-box}
+.moment span:before{left:0}
+.moment span:after{right:0}
+.findings{border-top:1px solid var(--ink);margin-top:1.52em;padding-top:1.25em}
+#recovery .date{margin:0;line-height:1.5}
+.findings strong{font-weight:650;white-space:nowrap}
+.safeguards{margin-top:1.55em;padding-top:1.16em;border-top:2px solid var(--ink)}
+.safeguards>div{display:grid;grid-template-columns:16.5% 1fr;align-items:baseline}
+.safeguards>div+div{margin-top:.72em}
+#recovery .safeguards h4{font-size:clamp(20px,1.82vw,34px);margin:0}
+@media screen and (min-width:931px){
+  .mast nav{gap:clamp(16px,2.01vw,42px)}
+  #recovery p:not(.lead,.date,.folio){font-size:clamp(16px,1.21vw,21px);line-height:1.64}
+}
+@media screen and (max-width:1100px){
+  .mast nav{gap:1.83vw;font-size:14px}
+  .mast{gap:2vw}
+  #recovery h4{font-size:21px}
+  .safeguards>div{grid-template-columns:8.25em 1fr}
+}
+@media screen and (max-width:930px){
+  .mast nav{font-size:16px;gap:2.7vw}
+  #recovery .title{font-size:clamp(27px,4.45vw,42px)}
+  #recovery .lead{font-size:16px}
+  .findings{grid-template-columns:1fr;row-gap:1.4em}
+  .findings article+article{border-top:1px solid var(--rule);padding-top:1.4em}
+  #recovery h4{margin-block:.38em}
+  .safeguards>div{grid-template-columns:7.7em 1fr}
+}
+@media screen and (max-width:740px){
+  .mast nav{font-size:15px;gap:0}
+  #recovery .title{font-size:clamp(26px,6.9vw,36px);margin:.64em 0 .35em;line-height:1.42}
+  #recovery .title span{display:block}
+  #recovery .when{font-size:15px;margin-top:1.55em}
+  .sequence{display:block;margin-top:.85em}
+  .sequence li{padding-left:1.55em;position:relative}
+  .sequence li:first-child{padding-bottom:1.45em}
+  .sequence li:first-child:before{content:"";position:absolute;width:1px;background:var(--rule);top:23px;bottom:-23px;left:5px}
+  .sequence li:after{content:"";position:absolute;top:17px;left:0;width:9px;height:9px;background:var(--paper);border:1px solid var(--ink);border-radius:50%}
+  .moment time{font-size:40px}
+  .moment span{display:none}
+  .safeguards>div{display:block}
+  #recovery h4,#recovery .safeguards h4{font-size:21px;margin-bottom:.34em}
+  .safeguards>div+div{margin-top:1.25em}
+}
+@media screen and (max-width:365px){
+  .mast nav{font-size:14px}
+  #recovery .title{font-size:24px}
+  #recovery h4,#recovery .safeguards h4{font-size:19px}
+  .sequence li{padding-left:1.35em}
+}
+@media print{
+  #recovery .title{font-size:44px;margin:.38em 0 .18em -.5em}
+  #recovery .lead{font-size:16px;max-width:none}
+  #recovery .when{font-size:14px;margin-top:12px}
+  .sequence{margin-top:10px}
+  .moment time{font-size:49px}
+  .moment span{margin-top:6px}
+  #recovery h4{font-size:23px;margin:6px 0 8px}
+  .findings{margin-top:18px;padding-top:16px}
+  #recovery .date{font-size:14px}
+  .safeguards{margin-top:21px;padding-top:15px}
+  .safeguards>div{grid-template-columns:15% 1fr}
+  .safeguards>div+div{margin-top:11px}
+  #recovery .safeguards h4{font-size:20px}
+}
+.stories article:only-child{grid-column:1/-1}
+@media screen and (min-width:931px){
+  .stories article:only-child{display:grid;grid-template-columns:1fr 1fr;column-gap:4.5%}
+  .stories article:only-child .date,.stories article:only-child h4{grid-column:1/-1}
+  .stories article:only-child .result{margin:0;align-self:start}
+}
+@media print{
+  .stories article:only-child{margin-top:15px;padding-top:29px}
+  .stories article:only-child h4{font-size:29px;margin:7px 0 15px}
+  .stories article:only-child p{font-size:18px;line-height:1.9;max-width:48em;text-wrap:balance}
+  .stories article:only-child p.date{font-size:16px}
+  .stories article:only-child .result{margin-top:25px}
+}
+@media screen{
+  .mast nav .pdf{font-variant:normal;text-decoration:underline;text-decoration-thickness:1px}
+  .mast nav a{min-height:44px;display:flex;align-items:center}
+  #future{padding-block:clamp(28px,2.4vw,48px) clamp(36px,3.3vw,66px)}
+  #future .line{padding-bottom:clamp(14px,1.1vw,26px);border-bottom:1px solid var(--rule);gap:1.4em}
+  #future .chapter{font-size:clamp(21px,2.06vw,38px)}
+  #future .up{white-space:nowrap}
+  #future .title{font-size:clamp(35px,3.58vw,66px);margin:.4em 0 .45em;line-height:1.36}
+}
+@media screen and (min-width:931px){
+  .mast{gap:1.9vw}
+  .mast nav{gap:clamp(14px,1.53vw,32px)}
+  .mast p,.mast time{white-space:nowrap}
+}
+@media screen and (min-width:931px) and (max-width:1040px){
+  .mast nav{gap:1.42vw}
+  .mast a[href="#future"] span,.mast a[href="#journey"] span{display:none}
+}
+@media screen and (min-width:741px) and (max-width:930px){
+  .mast nav{gap:2vw;font-size:15px}
+}
+@media screen and (max-width:380px){
+  .mast nav{font-size:13px}
+  .mast nav a{padding-inline:1px}
+}
+.ambition{display:grid;grid-template-columns:35% 1fr;column-gap:3.2%;align-items:stretch}
+.ambition figure{min-width:0;display:flex;flex-direction:column}
+.ambition img{width:100%;height:0;flex:1 1 0;min-height:0;object-fit:cover;object-position:50% 46%}
+.ambition figcaption{margin-top:.52em}
+.ambition figcaption strong{margin-right:.75em}
+#future .plan p:first-child{text-wrap:balance}
+#future .line .chapter{word-break:keep-all}
+#future .chapter,.plan p,.routes td,.consultation p{word-break:normal;line-break:strict}
+@media screen and (max-width:740px){
+  .ambition figcaption strong{display:block}
+  #future .chapter{flex:1}
+  .routes td,.ambition p,.consultation p{text-wrap:pretty}
+}
+.plan{font-size:clamp(16px,1.29vw,22px);line-height:1.68;align-self:center}
+.plan p+p{margin-top:.45em}
+.plan .pixels{font:700 clamp(32px,3.36vw,61px)/1.15 var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;letter-spacing:.01em}
+.plan .pixels strong{font-size:1.69em;letter-spacing:.015em}
+.plan p.pixels{margin-top:.3em}
+.plan p.sample{font-size:.86em;letter-spacing:.005em;color:var(--soft);margin-top:.45em}
+.routes{border-collapse:collapse;width:100%;margin:clamp(25px,2.2vw,48px) 0 0;table-layout:fixed;text-align:left;font-size:clamp(15px,1.18vw,21px);line-height:1.64}
+.routes th,.routes td{padding:.84em 1.12em .84em .5em;border-block:1px solid var(--rule);text-align:left;vertical-align:middle}
+.routes th{font:700 clamp(19px,1.84vw,34px)/1.45 var(--serif);color:var(--ink);letter-spacing:.01em;padding:.56em .35em}
+.routes th:first-child{width:24%}
+.routes thead th:nth-child(2){width:35%}
+.routes thead th{font-size:clamp(17px,1.49vw,28px);padding-block:.44em}
+.routes td:last-child{padding-right:.5em}
+.references{font-size:clamp(13px,.96vw,16px);line-height:1.72;color:var(--soft);margin-top:1em;letter-spacing:.005em}
+@media screen and (max-width:1100px){
+  .ambition{grid-template-columns:42% 1fr}
+  .routes th:first-child{width:23%}
+  .routes td{padding:.84em .78em}
+}
+@media screen and (max-width:930px){
+  .ambition{grid-template-columns:1fr 1.24fr}
+  .routes tbody th{font-size:18px}
+  .routes td{padding:.81em .6em}
+}
+@media screen and (max-width:740px){
+  #future .chapter{align-items:baseline;font-size:clamp(18px,3.55vw,23px);line-height:1.57}
+  #future .line{gap:.8em;align-items:flex-start;padding-bottom:.78em}
+  #future .up{font-size:13px;padding:.2em 0 .8em}
+  #future .title{font-size:clamp(24px,5.75vw,35px);margin:.57em 0 .68em;line-height:1.47}
+  #future .title span{display:inline}
+  .ambition{display:block}
+  .ambition figure{margin-top:1.34em;display:block}
+  .ambition img{height:auto;aspect-ratio:2.05}
+  .plan p.pixels{margin-top:.55em;font-size:clamp(32px,7.4vw,43px)}
+  .plan p.sample{font-size:14px}
+  .routes,.routes tbody,.routes tbody tr,.routes th,.routes td{display:block;width:100%;padding:0;border:none}
+  .routes thead{position:absolute;clip-path:inset(50%);overflow:hidden;white-space:nowrap;width:1px;height:1px}
+  .routes tbody tr{border-top:1px solid var(--rule);padding-block:1.17em}
+  .routes tbody{border-bottom:1px solid var(--rule)}
+  .routes tbody th:first-child{font-size:clamp(19px,4.7vw,24px);width:100%;margin-bottom:.46em}
+  .routes td:last-child{padding-right:0}
+  .routes td{font-size:16px;line-height:1.78}
+  .routes td+td{margin-top:.65em;border-left:2px solid var(--rule);padding-left:.87em}
+  .routes td+td:before{content:"確かめたいこと";display:block;font-weight:600;font-size:.87em;color:var(--soft);margin-bottom:.2em}
+}
+@media print{
+  #future .chapter{font-size:24px}
+  #future .title{font-size:36px;line-height:1.22;margin:12px 0 12px}
+  .ambition{grid-template-columns:39% 1fr;gap:30px}
+  .plan{font-size:14.5px;line-height:1.59}
+  .plan .pixels{font-size:31px;line-height:1.1}
+  .plan p.pixels{margin-top:.24em}
+  .plan p.sample{font-size:13.5px;margin-top:5px}
+  .ambition figcaption{font-size:13px;line-height:1.56}
+  .routes{margin:14px 0 0;font-size:14px;line-height:1.57}
+  .routes th{font-size:20px;padding:.54em .3em}
+  .routes thead th{font-size:17px;padding-block:.33em}
+  .routes td{padding:.43em 1.17em .43em .4em}
+  .routes th:first-child{width:23%}
+  .routes thead th:nth-child(2){width:35.5%}
+  .references{font-size:12px;margin-top:.7em}
+}
+.consultation{border-top:1.5px solid var(--ink);margin-top:1.2em;padding-top:1em}
+.consultation h4{display:flex;align-items:baseline;justify-content:space-between;gap:.5em;margin:0 0 .55em;font-size:clamp(23px,1.96vw,36px)}
+.consultation small{font-size:.63em;font-weight:500;letter-spacing:.05em;flex-shrink:0}
+
+.plan p span{white-space:nowrap}
+.topics{display:grid;grid-template-columns:23% 35% 38%;gap:2%;font-size:clamp(16px,1.16vw,21px);line-height:1.72}
+.topics h5{margin:0 0 .4em;color:var(--ink);font:700 1.21em/1.4 var(--serif);letter-spacing:.02em}
+.topics>div+div{border-left:1px solid var(--rule);padding-left:5.4%}
+.topics p+p{margin-top:.57em}
+@media screen and (max-width:930px){
+  .consultation h4{margin-bottom:.8em}
+  .topics{display:block;line-height:1.8}
+  .topics h5{font-size:1.11em;margin:0 0 .27em}
+  .topics>div+div{margin-top:1em;padding:1em 0 0;border-left:none;border-top:1px solid var(--cut)}
+}
+@media screen and (max-width:740px){
+  .consultation h4{font-size:clamp(18px,5.1vw,23px);margin-bottom:.72em;letter-spacing:0}
+  .consultation small{font-size:13px}
+}
+@media print{
+  .consultation{margin-top:.72em;padding-top:.65em}
+  .consultation h4{font-size:20px;margin-bottom:.42em;line-height:1.35}
+  .topics{font-size:13.6px;line-height:1.45;letter-spacing:.004em;grid-template-columns:22% 36.5% 37.5%}
+  .topics h5{font-size:16px;margin-bottom:.24em}
+  .topics p+p{margin-top:.34em}
+}
+</style>
+</head>
+<body>
+<main id="top">
+<section class="sheet opening" aria-labelledby="headline">
+  <header class="mast wrap">
+    <p>フラワーパーク <span>2026</span></p>
+    <nav aria-label="目次">
+      <a href="#journey">体験<span>の流れ</span></a><a href="#record"><span>花の</span>記録</a><a href="#cases"><span>会場の</span>運営</a><a href="#recovery">復帰<span>と点検</span></a><a href="#garden">庭<span>の投影</span></a><a href="#tent">テント<span>の投影</span></a>
+    <a href="#future">来年<span>の構想</span></a><a class="pdf" href="system-brief.pdf" aria-label="資料をPDFで開く（全7ページ）">PDF</a>
+    </nav>
+    <time datetime="2026-12-18">2026.12.18</time>
+  </header>
+  <div class="hero">
+    <img class="panorama" src="img/flowers.jpg" alt="ピンクと黄色の大輪が、集めた花と一緒に開くフィナーレの映像">
+    <div class="intro wrap">
+      <h1 id="headline">ランタンに集めた花が、<br>光の庭に咲く。</h1>
+      <p>園内7か所で出会った花を、<span>庭とテントのフィナーレにつなげました。</span></p>
+    </div>
+  </div>
+  <div class="wrap journey" id="journey">
+    <h2 class="chapter"><span>01</span>受付からフィナーレまで</h2>
+    <ol class="steps">
+      <li>
+        <img src="img/lantern.jpg" alt="受付の画面に並ぶ赤、黄、青のランタン" width="900" height="600">
+        <h3>受付で色を選ぶ</h3>
+        <p>ランタンを台に置き、赤・黄・青から色を選びます。選んだ色はランタンの記録用チップ（NFCタグ）に残ります。</p>
+      </li>
+      <li>
+        <img src="img/outdoor.webp" alt="青を選んだ人が屋外で出会うアジサイ、クレインブーケブルー" width="1600" height="900">
+        <h3>屋外で花を集める</h3>
+        <p>園内の7台を巡って花を集めます。青を選んだ人がこの台にランタンを置くと、アジサイが咲きます。</p>
+      </li>
+      <li>
+        <img src="img/reader.webp" alt="子機の画面に、集めた花の名前と青いランタンが現れる" width="1020" height="680">
+        <h3>子機にランタンを置く</h3>
+        <p>庭とテントには左右に読み取り台（子機）があります。子機が集めた花を画面に映し、親機へ送ります。</p>
+      </li>
+      <li>
+        <img src="img/blue.webp" alt="小さな花が広がる中に、青く光る大輪が咲く" width="1280" height="676">
+        <h3>親機が花を咲かせる</h3>
+        <p>親機が一人ひとりの花を映像に取り込みます。見上げると花が降り、光の中から大輪が開きます。</p>
+      </li>
+    </ol>
+    <div class="note">
+      <h3>花を次の台へつなぐ</h3>
+      <p>ランタンに付けた小さなタグに、選んだ色と集めた花を記録します。来場者はランタンを置くだけで、別の場所でも続きを楽しめます。運営スタッフは、サーバーPCの監視画面で受付からフィナーレまでの件数や各台の状態を確認できます。</p>
+    </div>
+    <div class="elsewhere">
+      <h3>園内のほかの体験</h3>
+      <p>集めた花を確認するチェッカー、撮影した写真を映すフォトボックスも設けました。</p>
+    </div>
+  </div>
+</section>
+
+<section id="record" class="sheet projection story" aria-labelledby="record-title">
+  <div class="wrap">
+    <div class="line">
+      <h2 class="chapter" id="record-title"><span>02</span>花の記録と監視</h2>
+      <a class="up" href="#top" aria-label="花の記録と監視から先頭へ">先頭へ ↑</a>
+      <p class="folio">フラワーパーク 2026　／　2026.12.18</p>
+    </div>
+    <h3 class="title">ランタンで運び、<span>サーバーに控えを残す</span></h3>
+    <div class="ledger">
+      <ol class="writes">
+        <li>
+          <h4><span>01</span>受付で色を書き込む</h4>
+          <p>来場者が色を選ぶと、受付の台がタグに日付・受付番号・色を書きます。出発の案内までランタンは置いたままです。</p>
+        </li>
+        <li>
+          <h4><span>02</span>屋外で一輪ずつ加える</h4>
+          <p>屋外の台は花をタグに加え、すぐに読み返します。書いた内容が合っていれば、画面にその花が咲きます。</p>
+        </li>
+        <li>
+          <h4><span>03</span>子機から親機へ花を渡す</h4>
+          <p>子機はタグに「フィナーレ受付済み」と書き、集めた花を親機に渡します。全ての花をサーバーにも送り、屋外から届かなかった記録を補います。</p>
+        </li>
+      </ol>
+      <div class="backup">
+        <figure class="screen">
+          <a href="img/count.png" aria-label="ランタンの記録の実画面を拡大"><img src="img/count.png" width="1320" height="554" alt="監視サーバーの「ランタンの記録」。12月5日の受付697件、花を1つ以上取得607件、フィナーレ受付済み235件"></a>
+          <figcaption><strong>12月5日　監視画面（機器名は非表示）</strong>受付697件、花を1つ以上取得607件、フィナーレ受付済み235件。</figcaption>
+        </figure>
+        <h4>通信が途切れても、次の台へ</h4>
+        <p>次の台はタグから花を読めるので、サーバーの返事を待たずに進めます。各台は控えを残し、通信が戻ると自動で再送します。タグの一部が読めないときは、端末やサーバーの控えと照合し、同じ体験と確認できた花だけを戻します。</p>
+      </div>
+    </div>
+    <div class="recovery">
+      <h3>置き直すか、タグを交換するか</h3>
+      <div class="choices">
+        <div class="choice">
+          <figure class="screen">
+            <a href="img/retry.jpg" aria-label="置き直しの受付画面を拡大"><img src="img/retry.jpg" width="1368" height="912" alt="受付の案内画面「先ほどのランタンを置き直してください」"></a>
+          </figure>
+          <div>
+            <h4>途中で持ち上げたら</h4>
+            <p>画面の案内に沿って、同じランタンを置き直します。屋外でも、先ほど選ばれた花を変えずに書き込みをやり直します。</p>
+          </div>
+        </div>
+        <div class="choice">
+          <figure class="screen">
+            <a href="img/staff.jpg" aria-label="スタッフへの案内画面を拡大"><img src="img/staff.jpg" width="1368" height="912" alt="受付の案内画面「ランタンをスタッフにお見せください」"></a>
+          </figure>
+          <div>
+            <h4>スタッフに引き継ぐとき</h4>
+            <p>同じタグを置くたびに書き込みに失敗し、5回続くとスタッフへの案内に変わります。12月12日には番号まで読めない例もありました。交換時は受付スタッフが予備タグを登録し、花は集め直します。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cases" class="sheet projection story" aria-labelledby="cases-title">
+  <div class="wrap">
+    <div class="line">
+      <h2 class="chapter" id="cases-title"><span>03</span>会場の運営</h2>
+      <a class="up" href="#top" aria-label="会場の運営から先頭へ">先頭へ ↑</a>
+      <p class="folio">フラワーパーク 2026　／　2026.12.18</p>
+    </div>
+    <h3 class="title">監視画面で、<span>会場の台を見守る</span></h3>
+    <figure class="screen stations">
+      <a href="img/terminals.png" aria-label="監視サーバーの稼働一覧を拡大"><img src="img/terminals.png" width="1750" height="232" alt="監視サーバーの端末一覧。左の子機・右の子機・親機の3台とも「通信あり」「起動中」"></a>
+      <figcaption><strong>11月13日　監視画面（機器名・IDは非表示）</strong>左から子機2台と親機。通信とアプリの状態を別々に確認し、必要な台に起動や停止を指示できます。</figcaption>
+    </figure>
+    <div class="stories">
+      <article>
+        <p class="date">12月11日　受付</p>
+        <h4>約2時間分の記録が後から届いた</h4>
+        <p>無線の中継機が止まり、受付の集計が途切れました。通信が戻ると、受付の台に残った88件がまとめて届きました。当日の控え125件を照らし合わせると、すべてサーバーに残っていました。</p>
+        <p class="result">受信時刻で数えると夕方の受付が一つの時間帯に集中します。12日からはタグに書いた時刻を優先して集計しています。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="recovery" class="sheet projection story" aria-labelledby="recovery-title">
+  <div class="wrap">
+    <div class="line">
+      <h2 class="chapter" id="recovery-title"><span>04</span>自動復帰と点検</h2>
+      <a class="up" href="#top" aria-label="自動復帰と点検から先頭へ">先頭へ ↑</a>
+      <p class="folio">フラワーパーク 2026　／　2026.12.18</p>
+    </div>
+    <h3 class="title">「起動中」でも、<span>映像は動いているか</span></h3>
+    <p class="lead">サーバーから再起動を指示できても、アプリの応答だけでは、来場者の前で映像が止まったことに気づけません。</p>
+    <p class="when">12月12日　屋外の台</p>
+    <ol class="sequence">
+      <li>
+        <div class="moment">
+          <time datetime="2026-12-12T16:53:00+09:00">16:53</time><span aria-hidden="true"></span>
+        </div>
+        <h4>アプリが応答を停止</h4>
+        <p>花が7つそろう演出でアプリが固まりました。異常終了や応答停止を見張る「RestartOnCrash」がアプリを自動で起動し直し、映像が戻りました。</p>
+      </li>
+      <li>
+        <div class="moment"><time datetime="2026-12-12T17:31:00+09:00">17:31</time></div>
+        <h4>動画だけが止まる</h4>
+        <p>タグの読み書きは成功しましたが、Windowsがエラーを出さずに動画の読み込みを止めました。約7分間に20回、置き直しの案内が出ました。台の再起動で復旧しました。</p>
+      </li>
+    </ol>
+    <div class="findings">
+      <article>
+        <p class="date">12月16日夜〜17日朝　屋外の別の台</p>
+        <h4>5秒ごとに全記録を確認</h4>
+        <p>待機映像が繰り返し止まりました。ランタンの記録が増え、送信済みか全件を調べる間に描画が待たされたことが有力な原因です。確認と描画を分けて一晩（約8時間）測ると、6秒ほどの停止は<strong>前夜の309回から0回</strong>に減りました。</p>
+      </article>
+      <article>
+        <p class="date">12月17日　フィナーレ子機の試作検証</p>
+        <h4>ランタンを置いた瞬間の負荷</h4>
+        <p>タグを読むと、途中から再開できるか調べるため、過去の履歴まで並べ直していました。当日分に絞り、描画とは別に探す方式を試作しました。会期末の記録量を想定した手元の試験で、描画の待ち時間が33ミリ秒を超えた回数は<strong>84回中82回から0回</strong>に減りました。</p>
+      </article>
+    </div>
+    <div class="safeguards">
+      <div>
+        <h4>いまの対策</h4>
+        <p>屋外では動画のコマが止まると読み直し、映像が動き出したら復旧と判断します。記録の保存や通信など、裏で動く69の処理も点検しました。更新する版は手元で通し録画し、開場前には前日との設定の違いを調べます。庭の親機は静止画で点検します。</p>
+      </div>
+      <div>
+        <h4>次の一手</h4>
+        <p>営業時間と映像の動きを照らし合わせ、上映中に映像が止まったときにスタッフに知らせる仕組みを提案します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="garden" class="sheet projection" aria-labelledby="garden-title">
+  <div class="wrap">
+    <div class="line">
+      <h2 class="chapter" id="garden-title"><span>05</span>庭の投影</h2>
+      <a class="up" href="#top" aria-label="庭の投影から先頭へ">先頭へ ↑</a>
+      <p class="folio">フラワーパーク 2026　／　2026.12.18</p>
+    </div>
+    <h3 class="title">鉄骨の線に、<span>映像のツタを重ねる</span></h3>
+    <div class="spread">
+      <figure class="venue">
+        <img src="img/garden.jpg" alt="中央の面と角度の違う右の面に格子と円を投影し、鉄骨との位置関係を確かめている様子" width="1400" height="1050">
+        <figcaption>現地での位置合わせ。格子の線と円を映し、面の折れ目でのずれを確かめました。</figcaption>
+      </figure>
+      <div class="explain">
+        <h4>鉄骨に合わせて光を遮る</h4>
+        <p>庭の投影面は中央と左右の3面に分かれ、手前を鉄骨が横切ります。会場の立体スキャン（Gaussian Splatting）から鉄骨の位置と太さを取り出し、背景の光を遮る「マスク」を作りました。</p>
+        <figure class="detail survey">
+          <img src="img/scan.webp" alt="正面から見たスキャン。縦横の鉄骨を金色、面が切り替わる左右の位置を水色で示した図" width="1240" height="456">
+          <figcaption>金色の線が鉄骨、水色の線が面の境目です。</figcaption>
+        </figure>
+        <h4>3面をつなぎ、ツタを合わせる</h4>
+        <p>Unityで各面の四隅と格子を動かし、境目の明るさをなじませました。さらに左右のツタの傾きと高さを現地で微調整し、実物の桟に沿って見える位置に合わせました。</p>
+      </div>
+    </div>
+    <figure class="outputs">
+      <div class="frames three">
+        <img src="img/side-one.webp" width="1200" height="632" alt="庭の左面用。折れ目に合わせて形を変えた映像">
+        <img src="img/center.webp" width="1200" height="632" alt="庭の中央面用。ツタで縁取られた鉄骨の両側に黄と青の花が開く">
+        <img src="img/side-two.webp" width="1200" height="632" alt="庭の右面用。桟に沿うツタと青い光の粒">
+      </div>
+      <figcaption><strong>補正後の映像（12月16日）</strong>左・中央・右の3面に送る映像です。両端は斜めの面に合わせてあらかじめ形を変え、黒い部分には映像を出しません。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="tent" class="sheet projection" aria-labelledby="tent-title">
+  <div class="wrap">
+    <div class="line">
+      <h2 class="chapter" id="tent-title"><span>06</span>テントの投影</h2>
+      <a class="up" href="#top" aria-label="テントの投影から先頭へ">先頭へ ↑</a>
+      <p class="folio">フラワーパーク 2026　／　2026.12.18</p>
+    </div>
+    <h3 class="title">斜めから映して、<span>曲がった幕でつなぐ</span></h3>
+    <div class="spread">
+      <figure class="venue">
+        <img src="img/canopy.webp" width="1600" height="860" alt="客席側から見上げたテント。丸くせり上がる幕に、青と金の光や花びらが広がっている">
+        <figcaption>テントでの投影風景。2台の映像を頭上の幕に広げ、台座の光と音も演出に合わせました。</figcaption>
+      </figure>
+      <div class="explain">
+        <h4>左右の光を内向きに交差させる</h4>
+        <p>軒の高さにプロジェクターを2台、水平に置きました。それぞれを内側に向け、反対側の幕へ斜めに映しています。</p>
+        <figure class="detail pair">
+          <div class="samples">
+            <img src="img/beam.webp" width="760" height="1014" alt="軒の骨組みに固定したプロジェクター">
+            <img src="img/grid.webp" width="1200" height="900" alt="12月17日のテント。左右の格子を色分けして映し、幕の中央下で線のずれを確認した様子">
+          </div>
+          <figcaption>軒に固定した投影機と、12月17日に幕に映した格子。</figcaption>
+        </figure>
+        <h4>幕の丸みに沿って格子を調整する</h4>
+        <p>斜めから映すと、幕の丸みに沿って線の間隔が変わります。左右の格子を色分けして映し、現地の写真を見ながら格子の点を動かしました。重なり過ぎる部分はマスクで隠しました。</p>
+      </div>
+    </div>
+    <div class="close">
+      <figure class="outputs">
+        <div class="frames two">
+          <img src="img/yellow.webp" width="1280" height="676" alt="テントの一方の投影機へ送る黄色い大輪と小さな花の映像">
+          <img src="img/blue.webp" width="1280" height="676" alt="もう一方の投影機へ送る青い大輪と小さな花の映像">
+        </div>
+        <figcaption><strong>2台に送る映像（12月16日）</strong>同じ場面を2台に分けて出力し、幕の上で一つの花畑に見せます。</figcaption>
+      </figure>
+      <div class="finish">
+        <h4>幕の上まで光を届ける</h4>
+        <p>上端を隠すマスクで映像が一部欠けていました。このマスクを外し、幕の上まで映ることを現地で確認しました。</p>
+        <p id="next"><strong>12月17日の仕上げ</strong>幕の中央下で線が二重に見えたため、左右の格子の高さと間隔を調整しました。現地の写真で線の重なりを確かめ、この補正を採用しました。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="future" class="sheet projection" aria-labelledby="future-title">
+  <div class="wrap">
+    <div class="line">
+      <h2 class="chapter" id="future-title"><span>07</span>来年、テントの<wbr>全面投影で<wbr>気になっていること</h2>
+      <a class="up" href="#top" aria-label="来年の全面投影から先頭へ">先頭へ ↑</a>
+      <p class="folio">フラワーパーク 2026　／　2026.12.18</p>
+    </div>
+    <h3 class="title">4面を一続きの映像に<span>できるか</span></h3>
+    <div class="ambition">
+      <div class="plan">
+        <p>12月18日現在、軒の骨組みの高さに<span>プロジェクター2台</span>を水平に置き、内向きに振って左右の光を交差させています。</p>
+        <p>来年はテント全面を4面に分けて映したいです。1台のPCで投影機4台分を描けるでしょうか。</p>
+        <p class="pixels">約 <strong>829</strong> 万画素</p>
+        <p class="sample">試算例　1,920 × 1,080画素 × 4面の合計</p>
+      </div>
+      <figure>
+        <img src="img/grid.webp" width="1200" height="900" alt="今年のテントの幕。左右から投影した黄と青の格子が中央で重なる">
+        <figcaption><strong>今年の位置合わせ</strong>曲がった幕のどこで4面を重ね、形と明るさをどう補正するか。</figcaption>
+      </figure>
+    </div>
+    <table class="routes" aria-label="全面投影に向けた3つの構成案。いずれも検討中">
+      <thead><tr><th scope="col">構成案（検討中）</th><th scope="col">できること</th><th scope="col">確かめたいこと</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">1台のPCから4出力</th>
+          <td>4出力対応のGPUを使い、Unityのカメラごとに出力先を指定すれば、演出を1台で管理できます。</td>
+          <td>GPUは必要な解像度で4画面を同時に出せるか。花が最も多い場面でも、描画が間に合うか。</td>
+        </tr>
+        <tr>
+          <th scope="row">複数のPCで分担</th>
+          <td>UnityのCluster Displayで同じ場面を同期し、各PCが担当範囲を描くことで負荷を分けられます。</td>
+          <td>同じコマを同時に映すには、画面の更新をそろえるフレームロックが必要か。外部の基準信号に合わせるゲンロックまで必要か。</td>
+        </tr>
+        <tr>
+          <th scope="row">映像分割器で4出力</th>
+          <td>PCの映像出力は1本で済みます。分割器が面ごとに違う範囲を切り出し、4台に送ります。</td>
+          <td>分割器の入出力は必要な解像度と毎秒のコマ数に対応するか。元の大きな映像をPCで描き切れるか。</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="references">参考資料　Unity「Camera.targetDisplay」「Cluster Display」　NVIDIA「Frame Lock」　Datapath「Fx4」　Epson「Blending the Image Edges」</p>
+    <div class="consultation">
+      <h4>中野さんに伺いたいこと<small>後藤より</small></h4>
+      <div class="topics">
+        <div>
+          <h5>全面投影</h5>
+          <p>花が継ぎ目を横切るとき、どこまで同期が必要でしょうか。4面をどう分け、どの構成から試すのがよいでしょうか。</p>
+        </div>
+        <div>
+          <h5>監視と通知</h5>
+          <p>アプリが動いたまま映像が止まりました。スタッフへの自動通知は検討中です（第4章）。</p>
+          <p>中野さんの現場では、どなたが何を見て監視していますか。映像の停止や描画の乱れをどう検知し、誰にどんな方法で通知していますか。</p>
+        </div>
+        <div>
+          <h5>機器の不調と連携</h5>
+          <p>無線の中継機が止まり、約2時間分の受付記録が復旧後に届きました（第3章）。</p>
+          <p>PC・投影機・センサー・タグ読み取り機の不調や、通信切れ、機器間の合図の取りこぼしをどう防ぎ、どう検知して復旧していますか。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+</body>
+</html>
